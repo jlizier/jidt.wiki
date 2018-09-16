@@ -9,6 +9,7 @@ Publications by other authors using JIDT to produce results include the followin
 
 Please let me know if you have published a paper using JIDT so I can add it here!
 
+  *  T. Muzzu, S. Mitolo, G.P. Gava, S.R. Schultz, ["Encoding of locomotion kinematics in the mouse cerebellum"](https://doi.org/10.1371/journal.pone.0203900), PLoS ONE 13(9): e0203900, 2018.
   * N. M. Timme and C. Lapish, ["A Tutorial for Information Theory in Neuroscience"](https://doi.org/10.1523/ENEURO.0052-18.2018), eNeuro, in press, 2018; doi:10.1523/ENEURO.0052-18.2018
   * S. Romano, N. X. Vinh, K. Verspoor, J. Bailey, ["The randomized information coefficient: assessing dependencies in noisy data"](https://doi.org/10.1007/s10994-017-5664-2), Machine Learning,  107(3), pp 509–549, 2018.
   * D. Sohn, K. Aronis, H. Ashikaga, ["Scale-Invariant Structures of Spiral Waves"](https://arxiv.org/abs/1806.10768), arXiv:1806.10768, 2018.
