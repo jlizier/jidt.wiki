@@ -5,7 +5,7 @@ The publication introducing JIDT is:
 
 ## Publications by other authors
 
-Publications by other authors using JIDT to produce results include the following.
+Publications by other authors using JIDT to produce results include the following. These are manually compiled -- to see an automatically compiled list (which includes any paper citing, but not necessarily using JIDT) see this [search on Google scholar](https://scholar.google.com.au/scholar?oi=bibs&hl=en&cites=13917402607833859794).
 
 Please let me know if you have published a paper using JIDT so I can add it here!
 
