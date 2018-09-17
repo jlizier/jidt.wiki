@@ -35,7 +35,7 @@ Joseph T. Lizier, "JIDT: An information-theoretic toolkit for studying the dynam
 
 And please [let me know](mailto:joseph.lizier_AT_gmail.com) about any publications resulting from its use!
 
-See other PublicationsUsingThisToolkit.
+See other [PublicationsUsingThisToolkit](PublicationsUsingThisToolkit).
 
 # News
 
