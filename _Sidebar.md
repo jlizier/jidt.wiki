@@ -37,4 +37,5 @@
 * For serious developers!
   * [Unit tests](JUnitTestCases)
   * [Ant scripts](AntScripts)
+  * [Making a new release](MakingANewRelease)
 * [Publications resulting](PublicationsUsingThisToolkit)
