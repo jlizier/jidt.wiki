@@ -11,7 +11,7 @@ Several sets of demonstration code are distributed with the toolkit. Links to th
     * [R_Examples](R_Examples) -- `demos/r` -- basic examples on using the Java toolkit from R using the rJava interface;
     * [JuliaExamples](JuliaExamples) -- `demos/julia` -- basic examples on using the Java toolkit from Julia;
     * [Clojure_Examples](Clojure_Examples) -- `demos/clojure/examples` -- basic examples on using the Java toolkit from Clojure;
-* [[GPU]] -- `demos/gpu` -- describes how to use the GPU implementation of the KSG estimators.
+* [[GPU]] -- describes how to use the GPU implementation of the KSG estimators (readme stored in `cuda` folder).
 * [SchreiberTeDemos](SchreiberTeDemos) -- `demos/octave/SchreiberTransferEntropyExamples` -- using the toolkit to reproduce the transfer entropy examples originally included in Schreiber's 2000 paper introducing transfer entropy;
 * [CellularAutomataDemos](CellularAutomataDemos) -- `demos/octave/CellularAutomata` -- using the Java toolkit to plot local information dynamics profiles in cellular automata; the demo is run under Octave or Matlab;
 * [DetectingInteractionLags](DetectingInteractionLags) -- `demos/octave/DetectingInteractionLags` -- demonstration of using the transfer entropy with source-destination lags; the demo is run under Octave or Matlab;
