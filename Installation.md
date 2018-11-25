@@ -21,6 +21,7 @@ There are only dependencies if:
  1. You don't have java installed - [download the Java SE / JDK](http://www.oracle.com/technetwork/java/javase/overview/index.html). It's better to install the JDK (development kit) instead of [JRE](http://java.com/) (runtime environment), since this will allow you to make Java code changes instead of only running the java code;
  1. You wish to (re-)build the project (if you're changing the source files or using an svn checkout) using the `build.xml` script - this requires [ant](http://ant.apache.org/). See [AntScripts](AntScripts) for build instructions;
  1. You wish to run the JUnit test cases - this requires [JUnit](http://www.junit.org/) - for how to run JUnit with our ant script see [JUnitTestCases](JUnitTestCases) and [AntScripts](AntScripts);
+ 1. You wish to use the GPU estimators - this requires a CUDA-enabled GPU card, and CUDA toolkit installed; see the [GPU](GPU) page for details.
  1. Additional preparation may be required to use JIDT in GNU Octave or Python; see [UseInOctaveMatlab](UseInOctaveMatlab) or [UseInPython](UseInPython) respectively.
 
 ## Install
@@ -30,6 +31,8 @@ If you have one of the distributions:
  1. To update to a new version, simply copy the new distribution over the top of the previous one.
 
 Otherwise, if you are running with the source code via git, see [AntScripts](AntScripts) regarding running `ant` to generate `infodynamics.jar`.
+
+Also, if you wish to use the GPU estimators you will need to build these via `ant` - see the [GPU](GPU) page.
 
 That's it.
 
