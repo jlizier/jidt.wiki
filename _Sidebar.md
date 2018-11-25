@@ -15,6 +15,7 @@
     * [R demos](R_Examples)
     * [Julia demos](JuliaExamples)
     * [Clojure demos](Clojure_Examples)
+  * [[GPU]]
   * [Cellular Automata](CellularAutomataDemos)
   * [Schreiber Transfer entropy demos](SchreiberTeDemos)
   * [Detecting interaction lags](DetectingInteractionLags)
