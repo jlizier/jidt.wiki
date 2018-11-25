@@ -2,7 +2,7 @@ _Description of how to build the project_
 
 ## Introduction
 
-Users may wish to build the code, perhaps if they are directly accessing the source files via svn or modifying the files. The source code may be compiled manually of course, or in your favourite IDE (Integrated Development
+Users may wish to build the code, perhaps if they are directly accessing the source files via git or modifying the files. The source code may be compiled manually of course, or in your favourite IDE (Integrated Development
 Environment), however JIDT provides an `ant` build script at the top level of the distribution, [build.xml](../blob/master/build.xml), to streamline this process.
 
 Apache ant (see http://ant.apache.org for description and downloads) is a command-line tool to build various interdependent targets in software projects, much like the older style Makefile for C/C++.
@@ -17,3 +17,7 @@ To build any of the following targets using [build.xml](../blob/master/build.xml
  * `jardist` -- packages the JIDT jar file in a distributable form, as per the jar-only distributions of the project;
  * `dist` -- runs unit tests, and packages the JIDT jar file, Javadocs, demos, etc in a distributable form, as per the full distributions of the project;
  * `clean` -- delete all compiled code etc built by the above commands.
+ * For the JIDT GPU library, the following ant calls apply:
+    * `gpu` -- to build the library
+    * `gpuclean` -- to delete all compiled code for the GPU library
+    * `gputest` -- to run tests of the GPU library, including JUnit tests
