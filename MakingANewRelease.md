@@ -7,7 +7,7 @@ This page, intended for developers, outlines the process we follow in making a n
  1. Check the PDFs for all Demos in the repository are up to date
  1. Update build.xml for the new version number
  1. Update readme-template.txt and README.md with release notes etc
- 1. Build the releases in a clean checkout. Do a tar.gz also next time so that execute permissions on jar and sh files remain (they don't in zip)
+ 1. Build the releases in a clean checkout.
  1. Check sha1 of the new release: `sha1sum infodynamics-dist-1.0.zip`
  1. Post release zip/tar.gz to both:
      1. github new release
