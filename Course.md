@@ -4,16 +4,20 @@ This page will host our course on "Information Theory for analysing Complex Syst
 
 For the time being, lecture slides are available in the ```course``` folder of the distribution (from v1.4.1).
 
-Lectures for each module are available via the following:
-* Module 1 -- [Introduction to Information Theory](../tree/master/course/Module1-IntroductionToInformationTheory/Lec1-IntroductionToInformationTheory.pdf)
-* Module 2 -- [What is information?](../tree/master/course/Module2-WhatIsInformation/Lec2-WhatIsInformation.pdf)
-* Module 3 -- [Getting to know JIDT](../tree/master/course/Module3-JIDT/Lec3a-IntroToJIDT.pdf)
-* Module 4 -- [Estimators and JIDT](../tree/master/course/Module4-EstimatorsAndJIDT/Lec3b-EstimatorsAndJIDT.pdf)
-* Module 5 -- [Self-organisation and case studies](../tree/master/course/Module5-SelfOrganisationAndCaseStudies/Lec4-SelfOrganisation.pdf)
-* Module 6 -- [Statistical significance](../tree/master/course/Module6-StatisticalSignificance/Lec5-StatSignificanceAndUndersampling.pdf)
-* Module 7 -- [Information dynamics I (information storage)](../tree/master/course/Module7-InformationDynamicsI/Lec6-InfoDynamics-PartI.pdf)
-* Module 8 -- [Information dynamics II (information transfer)](../tree/master/course/Module8-InformationDynamicsII/Lec7-InfoDynamics-PartII.pdf)
-* Module 9 -- [Network inference](../tree/master/course/Module9-NetworkAnalysis/Lec8-EffectiveNetworkInference.pdf)
-* Module 10 -- [Wrap up](../tree/master/course/Module10-WrapUp/Lec9-InfoTheoryWrapUp.pdf)
+Lectures for each module are organised into 3 sections or blocks, each designed for ~4 weeks of content for a 12-13 week semester. These are available via the following:
+* Section 1 - Fundamentals of information theory
+    * Module 1 -- [Introduction to Information Theory](../tree/master/course/Module1-IntroductionToInformationTheory/Lec1-IntroductionToInformationTheory.pdf)
+    * Module 2 -- [What is information?](../tree/master/course/Module2-WhatIsInformation/Lec2-WhatIsInformation.pdf)
+* Section 2 - Empirical use of information theory and JIDT
+    * Module 3 -- [Getting to know JIDT](../tree/master/course/Module3-JIDT/Lec3-IntroToJIDT.pdf)
+    * Module 4 -- [Estimators and JIDT](../tree/master/course/Module4-EstimatorsAndJIDT/Lec4-EstimatorsAndJIDT.pdf)
+    * Module 5 -- [Statistical significance](../tree/master/course/Module5-StatisticalSignificance/Lec5-StatSignificanceAndUndersampling.pdf)
+    * Module 6 -- [Self-organisation and case studies](../tree/master/course/Module6-SelfOrganisationAndCaseStudies/Lec6-SelfOrganisation.pdf)
+* Section 3 -- Information processing in complex systems
+    * Module 7 -- [Information processing in complex systems](../tree/master/course/Module7-InfoProcessingInComplexSystems/Lec7-InfoProcessing.pdf)
+    * Module 8 -- [Information storage](../tree/master/course/Module8-InformationStorage/Lec8-InfoStorage.pdf)
+    * Module 9 -- [Information transfer](../tree/master/course/Module9-InformationTransfer/Lec9-InfoTransfer.pdf)
+    * Module 10 -- [Effective network inference](../tree/master/course/Module10-EffectiveNetworkInference/Lec10-EffectiveNetworkInference.pdf)
+* Module 11 -- [Wrap up](../tree/master/course/Module11-WrapUp/Lec11-InfoTheoryWrapUp.pdf)
 
 A shorter introduction to JIDT is available as a [Tutorial](Tutorial).
