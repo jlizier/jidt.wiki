@@ -12,7 +12,7 @@ Lectures for each module are organised into 3 sections or blocks, each designed 
     * Module 3 -- [Getting to know JIDT](../tree/master/course/Module3-JIDT/Lec3-IntroToJIDT.pdf)
     * Module 4 -- [Estimators and JIDT](../tree/master/course/Module4-EstimatorsAndJIDT/Lec4-EstimatorsAndJIDT.pdf)
     * Module 5 -- [Statistical significance](../tree/master/course/Module5-StatisticalSignificance/Lec5-StatSignificanceAndUndersampling.pdf)
-    * Module 6 -- [Self-organisation and case studies](../tree/master/course/Module6-SelfOrganisationAndCaseStudies/Lec6-SelfOrganisation.pdf)
+    * Module 6 -- [Self-organisation and case studies](../tree/master/course/Module6-InfoTheoryAndSelfOrganisation/Lec6-SelfOrganisation.pdf)
 * Section 3 -- **Information processing in complex systems**
     * Module 7 -- [Information processing in complex systems](../tree/master/course/Module7-InfoProcessingInComplexSystems/Lec7-InfoProcessing.pdf)
     * Module 8 -- [Information storage](../tree/master/course/Module8-InformationStorage/Lec8-InfoStorage.pdf)
