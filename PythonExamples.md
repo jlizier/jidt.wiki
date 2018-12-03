@@ -193,6 +193,16 @@ teCalc.initialise() # Initialise leaving the parameters the same
 teCalc.setObservations(JArray(JDouble, 1)(sourceArray2), JArray(JDouble, 1)(destArray))
 result2 = teCalc.computeAverageLocalOfObservations()
 print("TE result %.4f nats; expected to be close to 0 nats for these uncorrelated Gaussians" % result2)
+
+# We can also compute the local TE values for the time-series samples here:
+#  (See more about utility of local TE in the CA demos)
+localTE = teCalc.computeLocalOfPreviousObservations();
+# Now: localTE is of type JArray, e.g. print(type(localTE)) will return <class 'jpype._jarray.double[]'>
+#  You can access individual entries, e.g. localTE[1], and use functions such as sum():
+print("Notice that the mean of locals, %.4f nats, equals the previous result" % \
+    (sum(localTE)/(numObservations-1)));
+# You can convert back to a native python list as follows if you wish:
+localTEPython = [x for x in localTE];
 ```
 
 ## Example 5 - Multivariate transfer entropy on binary data
