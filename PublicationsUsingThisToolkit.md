@@ -9,6 +9,7 @@ Publications by other authors using JIDT to produce results include the followin
 
 Please let me know if you have published a paper using JIDT so I can add it here!
 
+  * A. C. Puche Sarmiento, Y. Bocanegra García, J. F. Ochoa Gómez, ["Active information storage in Parkinson's disease: a resting state fMRI study over the sensorimotor cortex"](https://doi.org/10.1007/s11682-019-00037-3), Brain Imaging and Behavior, in press, 2019
   * K. Nam, N. Seong, ["Financial news-based stock movement prediction using causality analysis of influence in the Korean stock market"](https://doi.org/10.1016/j.dss.2018.11.004), Decision Support Systems, in press, 2018.
   * P. Kanda, M. Burke, R. Gupta, ["Time-varying causality between equity and currency returns in the United Kingdom: Evidence from over two centuries of data"](https://doi.org/10.1016/j.physa.2018.05.037), Physica A, 506, pp. 1060-1080, 2018.
   * I. Potapov, J. Latukka, J. Kim, P. Luukko, K. Aalto-Setälä & Esa Räsänen, ["Information transfer in QT-RR dynamics: Application to QT-correction"](https://doi.org/10.1038/s41598-018-33359-1), Scientific Reports 8, 14992, 2018.
