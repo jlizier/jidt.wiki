@@ -9,6 +9,7 @@ Publications by other authors using JIDT to produce results include the followin
 
 Please let me know if you have published a paper using JIDT so I can add it here!
 
+  * S.P. Fitzgibbon, A.S. Janania, T.S. Grummett, K.J. Pope, ["Detecting connectivity in EEG: A comparative study of data-driven effective connectivity measures"](https://doi.org/10.1016/j.compbiomed.2019.103329), Computers in Biology and Medicine, in press, 2019.
   * S. Keshmiri, H. Sumioka, M. Okubo and H. Ishiguro, ["An Information-Theoretic Approach to Quantitative Analysis of the Correspondence Between Skin Blood Flow and Functional Near-Infrared Spectroscopy Measurement in Prefrontal Cortex Activity"](https://doi.org/10.3389/fnins.2019.00079),  Frontiers in Neuroscience, 13, 79, 2019.
   * A. C. Puche Sarmiento, Y. Bocanegra García, J. F. Ochoa Gómez, ["Active information storage in Parkinson's disease: a resting state fMRI study over the sensorimotor cortex"](https://doi.org/10.1007/s11682-019-00037-3), Brain Imaging and Behavior, in press, 2019
   * J. Lee et al., ["Detecting System Anomalies in Multivariate Time Series with Information Transfer and Random Walk"](https://doi.org/10.1109/BDCAT.2018.00017), Proc. 2018 IEEE/ACM 5th International Conference on Big Data Computing Applications and Technologies (BDCAT), 2018.
