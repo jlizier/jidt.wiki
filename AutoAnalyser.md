@@ -16,13 +16,13 @@ Once you have done that, the demo:
 
 You have no excuses left not to use JIDT -- it is simply too easy!
 
-This demonstration is found at [demos/AutoAnalyser](../blob/master/demos/AutoAnalyser) in the svn or [full distribution](Downloads).
+This demonstration is found at [demos/AutoAnalyser](../blob/master/demos/AutoAnalyser) in the repo or [full distribution](Downloads).
 
 ### Running the Auto Analyser GUI app
 
-Run the `AutoAnalyser` GUI app from the `demos/AutoAnalyser` folder via either:
- 1. Double-clicking your `infodynamics.jar` file (though note this does not give you a console for full calculation details or errors), OR
- 1. Run the AutoAnalyser launcher shell script, via either:
+Run the `AutoAnalyser` GUI app via either:
+ 1. Double-clicking your `infodynamics.jar` file in the top level of the distribution (though note this does not give you a console for full calculation details or errors), OR
+ 1. Run the AutoAnalyser launcher shell script from the `demos/AutoAnalyser` folder, via either:
   a. the shell script `launchAutoAnalyser.sh` (may require `chmod u+x`), or
   a. the batch file `launchAutoAnalyser.bat` (for Windows).
 
