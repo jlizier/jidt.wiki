@@ -2,16 +2,19 @@ _Description of planned features and schedule_
 
 ## Introduction
 
-This page lays out the new features I plan on including in the toolkit, and their priority (OK, so this is more of a placeholder than anything else ...).
+This page lays out the new features I plan on including in the toolkit, and their priority (may not necessarily be up to date -- also see [Issues](https://github.com/jlizier/jidt/issues) page for marked enhancements).
 
-## New features planned
+## Target Release 2.0:
 
-New features to be implemented: (_note_: this is well out of date ...)
+### Highest priority (required for 2.0):
+* Align interfaces for estimators for discrete and continuous-valued data - see [Issue 66](https://github.com/jlizier/jidt/issues/66)
+* Add a new console panel to the AutoAnalyser for longer output for more complex calculations - see [Issue 61](https://github.com/jlizier/jidt/issues/61)
+* Add support for multivariate calculations to the AutoAnalyser - see [Issue 78](https://github.com/jlizier/jidt/issues/78)
 
-Release 0.3:
- 1. Alter !MutualInfoCalculatorMultiVariate significance calculations to specify which variable should be reordered - Issue 4
+### Medium priority:
+* Implement dynamic/serial correlation correction for Gaussian estimators (at minimum by sub-sampling, more investigation required for more advanced methods)
+* Implement analytic forms for null surrogate distributions for KSG estimators in statistical significance calculations (requires full investigation here)
 
-Low priority / later:
- 1. `main()` function on as many calculators as possible, taking in file references for data, and the main parameters, and return the value of the calculation to standard output. Have a new `demos/java/calculationScripts/` directory with shell scripts to call these calculations on demo data files.
-
-TODO - evaluate other Issues ...
+## Expansions of functionality (lower priority)
+* Implement Partial Information Decomposition estimators, pulling in our previous framework from [JPID](https://github.com/jlizier/jpid) and adding implementation of Conor's [Pointwise PID measures](https://doi.org/10.3390/e20040297)
+* KSG estimators for periodic variables, e.g. for information measures on phase values, first merging in the [PR from Oscar](https://github.com/jlizier/jidt/pull/76) for MI, then engineering this into conditional MI as well.
