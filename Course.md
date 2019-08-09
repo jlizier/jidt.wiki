@@ -5,7 +5,7 @@ This page will host our course on "Information Theory for analysing Complex Syst
 For the time being, lecture slides are available in the ```course``` folder of the distribution (from v1.4.1).
 
 Lectures for each module are organised into 3 sections or blocks, each designed for ~4 weeks of content for a 12-13 week semester. These are available via the following:
-* Module 0 -- **[Overview](../tree/master/course/Module0-Overview/Lec0a-IntroToCourse)**
+* Module 0 -- **[Overview](../tree/master/course/Module0-Overview/Lec0a-IntroToCourse.pdf)**
 * Section 1 -- **Fundamentals of information theory**
     * Module 1 -- [Introduction to Information Theory](../tree/master/course/Module1-IntroductionToInformationTheory/Lec1-IntroductionToInformationTheory.pdf)
     * Module 2 -- [What is information?](../tree/master/course/Module2-WhatIsInformation/Lec2-WhatIsInformation.pdf)
