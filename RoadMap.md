@@ -12,7 +12,7 @@ This page lays out the new features I plan on including in the toolkit, and thei
 * Add support for multivariate calculations to the AutoAnalyser - see [Issue 78](https://github.com/jlizier/jidt/issues/78)
 
 ### Medium priority:
-* Implement dynamic/serial correlation correction for Gaussian estimators (at minimum by sub-sampling, more investigation required for more advanced methods)
+* Implement dynamic/serial correlation correction for Gaussian estimators (at minimum by sub-sampling, more investigation required for more advanced methods) and discrete estimators
 * Implement analytic forms for null surrogate distributions for KSG estimators in statistical significance calculations (requires full investigation here)
 
 ## Expansions of functionality (lower priority)
