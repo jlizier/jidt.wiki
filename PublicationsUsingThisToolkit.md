@@ -9,6 +9,7 @@ Publications by other authors using JIDT to produce results include the followin
 
 Please let me know if you have published a paper using JIDT so I can add it here!
 
+  * C.H. Lubba, Z. Ouyang, N.S. Jones, T.M. Bruns, S.R. Schultz, ["Bladder pressure encoding by near-independent fibre subpopulations - implications for decoding"](https://doi.org/10.1101/826297), bioRxiv, doi:10.1101/826297, 2019
   *  S. Kumar, K. Yoo, M.D. Rosenberg,  D. Scheinost, R.T. Constable, S. Zhang, C.‐S.R. Li, M.M. Chun ["An information network flow approach for measuring functional connectivity and predicting behavior"](https://doi.org/10.1002/brb3.1346). Brain and Behavior, e01346, 2019.
   * S.P. Fitzgibbon, A.S. Janania, T.S. Grummett, K.J. Pope, ["Detecting connectivity in EEG: A comparative study of data-driven effective connectivity measures"](https://doi.org/10.1016/j.compbiomed.2019.103329), Computers in Biology and Medicine, in press, 2019.
   * S. Keshmiri, H. Sumioka, M. Okubo and H. Ishiguro, ["An Information-Theoretic Approach to Quantitative Analysis of the Correspondence Between Skin Blood Flow and Functional Near-Infrared Spectroscopy Measurement in Prefrontal Cortex Activity"](https://doi.org/10.3389/fnins.2019.00079),  Frontiers in Neuroscience, 13, 79, 2019.
