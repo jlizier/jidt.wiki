@@ -16,7 +16,7 @@ Getting `java.lang.OutOfMemoryError` errors means that the heap space allocated 
 If you are running Java directly, then you can increase the maximum heap space by adding an argument to the `java` command such as `-Xmx512M` to request 512 MB heap space, for example.
 
 When running Java from other environments, e.g. in an IDE, in Matlab, GNU Octave, Python etc, you will need to specify this parameter in a manner dependent on that environment:
- * Matlab often gives this error because the heap space is usually set to a rather low value. Increasing the heap space allocated by Matlab to the JVM is described e.g. [here](http://www.mathworks.com.au/help/matlab/matlab_env/preferences.html#bsemees-1).
+ * Matlab often gives this error because the heap space is usually set to a rather low value. Increasing the heap space allocated by Matlab to the JVM is described e.g. [here](https://au.mathworks.com/help/matlab/matlab_external/java-heap-memory-preferences.html).
  * For Python via JPype, you can specify this parameter when calling the `startJVM()` function; see comments in the PythonExamples.
  * For Julia, you can specify this parameter when calling the `JavaCall.init()` method; see comments in the JuliaExamples.
 
