@@ -1,6 +1,6 @@
 # Information theory and directed network inference (using JIDT and IDTxl)
 
-Software showcase at [CNS*2020](https://www.cnsorg.org/), to be held on July 18 11pm Berlin time (July 19 7am Sydney time), 2020
+Software showcase at [CNS*2020](https://www.cnsorg.org/), to be held online on July 18 11pm Berlin time (July 19 7am Sydney time), 2020  ([description](https://www.cnsorg.org/cns-2020-tutorials#S1) of this tutorial at CNS*2020)
 
 To attend, please [register](https://ocns.memberclicks.net/index.php?option=com_mc&view=mc&mcid=form_265080) to CNS*2020 (free!)
 
@@ -23,7 +23,13 @@ This tutorial session will help you get started with software analyses via brief
 
 ## Links to resources
 
-To be added!
+1. Course: Information theory and complex systems (alpha version) --
+    * [homepage](http://lizier.me/joseph/software/jidt/course/)
+    * [slides](Course)
+    * [videos](https://www.youtube.com/playlist?list=PLOfPLLxr5gsVLSlmzcMnsFANb-uWkArby)
+1. Google groups for support:
+    * [JIDT](http://groups.google.com/d/forum/jidt-discuss) google group
+    * [IDTxl](https://groups.google.com/forum/#!forum/idtxl) google group
 
 ## Background reading:
 
