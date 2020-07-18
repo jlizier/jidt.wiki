@@ -31,6 +31,7 @@ This tutorial session will help you get started with software analyses via brief
 1. Google groups for support:
     * [JIDT](http://groups.google.com/d/forum/jidt-discuss) google group
     * [IDTxl](https://groups.google.com/forum/#!forum/idtxl) google group
+1. Related [Workshop](https://bit.ly/cns2020itw) on Methods of Information Theory in Computational Neuroscience at CNS*2020
 
 ## Background reading:
 
