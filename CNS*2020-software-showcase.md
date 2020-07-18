@@ -23,6 +23,7 @@ This tutorial session will help you get started with software analyses via brief
 
 ## Links to resources
 
+1. [Slides](http://lizier.me/joseph/presentations/20200719-NovelliLizier-CNS2020SoftwareShowcase.pdf) for the showcase
 1. Course: Information theory and complex systems (alpha version) --
     * [homepage](http://lizier.me/joseph/software/jidt/course/)
     * [slides](Course)
