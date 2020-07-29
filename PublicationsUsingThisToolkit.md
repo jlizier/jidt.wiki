@@ -8,7 +8,8 @@ The publication introducing JIDT is:
 Publications by other authors using JIDT to produce results include the following. These are manually compiled -- to see an automatically compiled list (which includes any paper citing, but not necessarily using JIDT) see this [search on Google scholar](https://scholar.google.com.au/scholar?oi=bibs&hl=en&cites=13917402607833859794).
 
 Please let me know if you have published a paper using JIDT so I can add it here!
-  * S. Roy, M.J. Shirazi, B. Jantzen, and N. Abaid. ["Effect of visual and auditory sensing cues on collective behavior in Vicsek models"](https://doi.org/10.1103/PhysRevE.100.062415) Physical Review E, 100(6): 062415, 2019.
+  * G. Ramos-Fernandez, S.E. Smith Aguilar, D.C. Krakauer and J.C. Flack, ["Collective Computation in Animal Fission-Fusion Dynamics"](https://doi.org/10.3389/frobt.2020.00090), Froniers in Robotics and AI, 7:90, 2020.
+  * S. Roy, M.J. Shirazi, B. Jantzen, and N. Abaid, ["Effect of visual and auditory sensing cues on collective behavior in Vicsek models"](https://doi.org/10.1103/PhysRevE.100.062415) Physical Review E, 100(6): 062415, 2019.
   * S. Roy, K. Howes, R. Müller, S. Butail, and N. Abaid, ["Extracting Interactions between Flying Bat Pairs Using Model-Free Methods"](https://doi.org/10.3390/e21010042), Entropy, 21(1):42, 2019.
   * C.H. Lubba, Z. Ouyang, N.S. Jones, T.M. Bruns, S.R. Schultz, ["Bladder pressure encoding by near-independent fibre subpopulations - implications for decoding"](https://doi.org/10.1101/826297), bioRxiv, doi:10.1101/826297, 2019
   * S. Kumar, K. Yoo, M.D. Rosenberg,  D. Scheinost, R.T. Constable, S. Zhang, C.‐S.R. Li, M.M. Chun ["An information network flow approach for measuring functional connectivity and predicting behavior"](https://doi.org/10.1002/brb3.1346). Brain and Behavior, e01346, 2019.
