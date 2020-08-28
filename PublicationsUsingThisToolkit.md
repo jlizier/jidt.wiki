@@ -8,6 +8,7 @@ The publication introducing JIDT is:
 Publications by other authors using JIDT to produce results include the following. These are manually compiled -- to see an automatically compiled list (which includes any paper citing, but not necessarily using JIDT) see this [search on Google scholar](https://scholar.google.com.au/scholar?oi=bibs&hl=en&cites=13917402607833859794).
 
 Please let me know if you have published a paper using JIDT so I can add it here!
+  * P.M Burns, A. Castel, B. Javier, M. Cao, M. Paquet, G. Fecteau, A. Desrochers, M. Frasch, ["Recording and manipulation of vagus nerve electrical activity in chronically instrumented unanesthetized near term fetal sheep"](https://doi.org/10.6084/m9.figshare.7228307.v2), doi:10.6084/m9.figshare.7228307.v2 (preprint)
   * S. Keshmiri, ["Stress Changes the Resting-State Cortical Flow of Information from Distributed to Frontally Directed Patterns "](https://doi.org/10.3390/biology9080236), Biology, 9(8), 236, 2020.
   * G. Ramos-Fernandez, S.E. Smith Aguilar, D.C. Krakauer and J.C. Flack, ["Collective Computation in Animal Fission-Fusion Dynamics"](https://doi.org/10.3389/frobt.2020.00090), Froniers in Robotics and AI, 7:90, 2020.
   * S. Roy, M.J. Shirazi, B. Jantzen, and N. Abaid, ["Effect of visual and auditory sensing cues on collective behavior in Vicsek models"](https://doi.org/10.1103/PhysRevE.100.062415) Physical Review E, 100(6): 062415, 2019.
