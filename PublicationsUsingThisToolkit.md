@@ -8,6 +8,7 @@ The publication introducing JIDT is:
 Publications by other authors using JIDT to produce results include the following. These are manually compiled -- to see an automatically compiled list (which includes any paper citing, but not necessarily using JIDT) see this [search on Google scholar](https://scholar.google.com.au/scholar?oi=bibs&hl=en&cites=13917402607833859794).
 
 Please let me know if you have published a paper using JIDT so I can add it here!
+  * S. Roy, ["Quantifying interactions among car drivers using information theory"](https://doi.org/10.1063/5.0023243), Chao, 30, 113125 2020
   * W. zu Castell & H. Schrenk, ["Computing the adaptive cycle"](https://www.nature.com/articles/s41598-020-74888-y), Scientific Reports, 10, 18175, 2020
   * P.M Burns, A. Castel, B. Javier, M. Cao, M. Paquet, G. Fecteau, A. Desrochers, M. Frasch, ["Recording and manipulation of vagus nerve electrical activity in chronically instrumented unanesthetized near term fetal sheep"](https://doi.org/10.6084/m9.figshare.7228307.v2), doi:10.6084/m9.figshare.7228307.v2 (preprint), 2020
   * S. Keshmiri, ["Stress Changes the Resting-State Cortical Flow of Information from Distributed to Frontally Directed Patterns "](https://doi.org/10.3390/biology9080236), Biology, 9(8), 236, 2020.
