@@ -53,3 +53,9 @@ The AutoAnalyser demo requires the numpy library in order to perform array conve
 For static methods, you can call them on the reference to the class itself.
 
 Several longer examples of using the toolkit in Python can be viewed at [PythonExamples](PythonExamples).
+
+**Numpy linalg** -- Finally, [@olivercliff](https://github.com/olivercliff) reports that there is a known issue with jpype being used in conjunction with the numpy linalg solver, as detailed [on the numpy repo](https://github.com/numpy/numpy/issues/15691) and [on the jpype repo](https://github.com/jpype-project/jpype/issues/808). The current fix is to set the number of threads for numpy to 1 using:
+```
+import os
+os.environ['OMP_NUM_THREADS'] = '1'
+```
