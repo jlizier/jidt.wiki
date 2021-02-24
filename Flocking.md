@@ -1,4 +1,4 @@
-_Scripts to generate transfer entropy between pairs in flocks_
+_Scripts to compute transfer entropy between interacting pairs in flocks_
 
 [Demos](Demos) > Flocking/Swarming scripts
 
@@ -24,7 +24,7 @@ Swarm/flocking data has many differences to regular multivariate time series, an
 * You could select shorter time series when pairs are both in frame and within interaction range. But you'll be left with very little data for each pair.
 * The relevant information for an interaction between two individuals in a flock/swarm is not directly in their absolute position/velocity (which is the raw tracking data we usually have). Instead, the relevant information sits in other derived variables -- i.e. relative headings, relative distances, etc. Think of how one individual in the swarm updates it's heading/speed in a 3-zone model -- it uses relative headings and velocities of its near neighbours, not their absolute headings / velocities. 
 
-Our approach, as detailed in the papers above:
+In order to address these issues, our approach as detailed in the papers above:
 1. Extracts sample observations of source-target interactions from all observed pairs with a given range in the tracking view at each timestep, extracting the relative headings / velocities and heading updates (as detailed above). This pulls the relevant variables for examining how relative information from the source adds predictive information about the target individual's state update.
 1. Uses all of those sample observations -- across all sampled source-target interactions -- to make a single information-theoretic calculation of transfer entropy. This assumes that all individuals are behaving in a homogeneous fashion when presented with a relative  source individual, allowing us to hone in on the relevant information and combine across all pairs to increase statistical power (i.e. avoid the issue of having too few time samples for any pair).
 
@@ -32,30 +32,71 @@ This approach is used to return an average transfer entropy across all sample so
 
 ### Step 1 -- obtain some data
 
-We will do this using the [NetLogo](https://ccl.northwestern.edu/netlogo/) script contained in the folder `demos/octave/FlockingAnalysis/NetLogoExample`. This is just an example to generate some data -- you can use your own data from other sources; see info on how to change how this is loaded in step 2 below.
+This is just an example to generate some data -- you can use your own data from other sources; see info on how to change how this is loaded in step 2 below.
 
-Start NetLogo (it works in NetLogo v6, may need some minor tweaks for NetLogo v5 - I can point you to those if required), and click the go continuous button. This will write files positionsx.txt, positionsy.txt and headings.txt, with data for every member of the flock (each row is one time step, each column is for one individual in the flock - read the NetLogo code to see more details on the format). It will stop appending to these files after 4000 time steps, so you can stop the simulation after that (That will be an awful lot of data anyway, you don't need it to run that long). The data might be of better quality if we have multiple shorter runs (from different initial conditions). To do that, you can stop the simulation after say 300 time steps, then rename those files to e.g. positions1x.txt, positions1y.txt and headings1.txt, then setup the simulation and click go again to generation new data files. Keep looping on stopping the simulation and moving the files until you have say 5 repeat runs of 300 time steps each. Again, this is still a lot of data. To see if you have it working, try just one file with say 50 time steps.
+We will generate sample data using the [NetLogo](https://ccl.northwestern.edu/netlogo/) script at `demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo` (see in [repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo)). This NetLogo model, which simulates simple 3-zone flocking behaviour in 2D, has been adapted from the original CC BY NC SA 3.0 licensed `Flocking` model distributed with NetLogo, and is released under the same license.
 
-### Step 2 -- run the transfer entropy analysis
+The fastest way to generate sample flocking data via this NetLogo model is as follows:
+1. Open this script using NetLogo v6 (some tweaks to the file I/O may be required for NetLogo v5)
+1. Click the go continuous button.
+1. Stop the simulation after a few hundered or a thousand time steps.
 
+The model will have written files `positionsx.txt`, `positionsy.txt` and `headings.txt` in thesame folder, which each record the eponymous data for every member of the flock: each row is one time step, each column is for one individual in the flock - read the NetLogo code to see more details on the format. It will stop appending to these files after 4000 time steps, so you can stop the simulation after that - that will be an awful lot of data anyway, you don't need it to run that long.
 
-In Matlab or Octave, run all of the following from the subfolder NetLogoExample. These types of analysis should always be run from where the loadProperties.m file for the particular experiment is located. That file contains all of the parameter settings your analysis needs - you shouldn't need to tweak any of the code at this point in your project. (Ideally the data will be in the same location, but if not that can be set in the loadProperties.m file.). Have a look through the loadProperties.m file to see what parameters you can change -- all of those are documented in some way.
+The data will be of better quality if we have multiple shorter runs from different initial conditions. To do that, you can:
+1. Stop the simulation after say 300 time steps, then rename those files to e.g. `positions1x.txt`, `positions1y.txt` and `headings1.txt`.
+1. Then click the Setup button to reinitialise the simulation and
+1. Click go again to generate new data files -- Stop the simulation after another say 300 time steps (doesn't have to be exactly the same number).
+1. Keep looping on stopping the simulation and renaming the files until you have say 5 repeat runs of approximately 300 time steps each. 
 
-0. At the Matlab prompt, manually add the location of the analysis scripts (which are at demos/octave/FlockingAnalysis) using addPath, e.g. the scripts should still be in the folder above:
-   addpath('..');
+This is a significant amount of data, which is good for nice results ... but to check if you have it working, try first to run the analysis below with just one file set with say 50 time steps.
 
-1. Check the properties are all ok in the loadProperties.m file for this experiment.
-For you, probably the most important when you change to running your own analysis later on will be how the data files are named, e.g., if you have several data files here instead of just one, you will need to change the properties.files line to be, e.g.:
+### Step 2 -- check resources
+
+Your transfer entropy analysis requires three separate resources, which can be in three separate folders:
+1. The analysis scripts at `demos/octave/FlockingAnalysis` in the JIDT tree;
+1. A properties file describing the parameters for this analysis. If you are running with the NetLogo flocking example above, the sample properties file is distributed at `demos/octave/FlockingAnalysis/NetLogoExample/loadProperties.m` (see in [repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/loadProperties.m)).
+1. Your data (as per the above step). It can be in the same location as the properties file, or else the location folder can be set in that script.
+
+## Step 3 -- set up your properties file
+
+Your `loadProperties.m` file contains all of the parameter settings your analysis needs - aside from setting these properties, you shouldn't need to tweak any of the code for a standard analysis.
+
+Have a look through the `loadProperties.m` file to see what parameters you can change -- all of those are documented in some way. They include:
+* location of the data file(s) (`properties.files`),
+* which matlab function file to use to read these data files into our standard format or you can add your own file reader (`properties.loadScript`),
+* where to write the results (`properties.resultsFile`),
+* which transfer entropy estimator to use from Gaussian or KSG (`properties.estimator`), and
+* which transfer entropy parameters to set (e.g. target history dimension k in `properties.k`) or else a range within which to optimise these parameters (e.g. `properties.kRange`), etc.
+
+Your next step in an analysis is to check that the properties are all ok in the `loadProperties.m` file for this experiment.
+
+Probably the most important property to check when you change to running your own analysis later on will be how the data files are named, located and accessed. The naming convention for your files may also depend on which script you specify to load your data into our standard format. The file is currently set up for our NetLogo example, which uses `loadseparatexy.m` to read in the data files; this script take a template as the file name (`'positions%s.txt'`) and then substitutes `'x'` and `'y'` for the `'%s'` placeholder to make the two filenames it required. There are other file loaders available for other input file formats (see the `load*.m` files), or you can write your own loader and specify it via the `loadScript` property. See the existing file loaders for the data format we require these loaders to return.
+
+You will also see in the properties file that if you have several data files here instead of just one, this can be handled by specifying a cell array or list in the `files` property. For the NetLogo example above, if you generate multiple data files as per the suggestion, you would to change the value of files line to be, e.g.:
+```matlab
 properties.files = {'positions1%s.txt', 'positions2%s.txt', 'positions3%s.txt', 'positions4%s.txt', 'positions5%s.txt'};
-And also, you can point the workflow to an arbitrary file loading function, so that you can use whatever input data format you want -- the loading scripts all need to return the loaded data in a common format (see the example loaders for what that return format is, and what input formats are currently supported)
+```
 
-2. Load in the properties for this experiment by running the loadProperties.m file. You will need to rerun this whenever you change any parameters so that they take effect.
-   loadProperties
+### Step 4 -- run the transfer entropy analysis
 
-3. Calculate the information theoretic quantities and save them to the results file named in loadProperties:
-   runAnalysis(properties)
-This will finish by printing out an average transfer entropy across all interacting pairs.
-
-4. Read the results from the file and plot the local TEs against relative source-target position:
-   plotLocalTEs()
-That plotting file makes a visualisation of the average transfer entropy with respect to relative position of the source to a target. That's a different type of visualisation to those in our paper with the Theraulaz group (lead author Crosato). You should be able to follow how that plot file is reading the local transfer entropies from the results file though if you want to make any other type of visualisation, such as videos of local TE like our PLOS One paper 2012.
+You can run a sample analysis as follows:
+1. In Matlab or Octave, change to the folder where your `loadProperties.m` file for the current experiment resides (for the above NetLogo example this is `demos/octave/FlockingAnalysis/NetLogoExample/`). You will run all of the following analysis scripts from this location.
+1. At the Matlab prompt, manually add the location of the analysis scripts (which are at `demos/octave/FlockingAnalysis` in your JIDT distribution) using `addPath`. For the NetLogo example, the scripts should still be in the folder above and so you would run:
+    ```matlab
+    addpath('..');
+    ```
+1. Load in the properties for this experiment by running the `loadProperties.m` file. You will need to rerun this whenever you change any parameters so that they take effect.
+    ```matlab
+    loadProperties
+    ```
+1. Calculate the information theoretic quantities (transfer entropy and active information storage) and save them to the results file named in `loadProperties.m`:
+    ```matlab
+    runAnalysis(properties)
+    ```
+    This will finish by printing out an average transfer entropy across all interacting pairs.
+1. Read the results from the file and plot the local TEs against relative source-target position:
+    ```matlab
+    plotLocalTEs()
+    ```
+That plotting file makes a visualisation of the average transfer entropy with respect to relative position of the source to a target. That's a different type of visualisation to those in our paper [Crosato et al.](http://doi.org/10.1007/s11721-018-0157-x) above. You should be able to follow how this plot file is reading the local transfer entropies from the results file though if you want to make any other type of visualisation, such as videos of local TE such as we make in [Wang et al](http://dx.doi.org/10.1371/journal.pone.0040084) above.
