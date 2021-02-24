@@ -58,11 +58,11 @@ Your transfer entropy analysis requires three separate resources, which can be i
 1. A properties file describing the parameters for this analysis. If you are running with the NetLogo flocking example above, the sample properties file is distributed at `demos/octave/FlockingAnalysis/NetLogoExample/loadProperties.m` (see in [repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/loadProperties.m)).
 1. Your data (as per the above step). It can be in the same location as the properties file, or else the location folder can be set in that script.
 
-## Step 3 -- set up your properties file
+### Step 3 -- set up your properties file
 
 Your `loadProperties.m` file contains all of the parameter settings your analysis needs - aside from setting these properties, you shouldn't need to tweak any of the code for a standard analysis.
 
-Have a look through the `loadProperties.m` file to see what parameters you can change -- all of those are documented in some way. They include:
+Have a look through the `loadProperties.m` file to see what parameters you can change -- all of those are documented in that sample properties file in some way. They include:
 * location of the data file(s) (`properties.files`),
 * which matlab function file to use to read these data files into our standard format or you can add your own file reader (`properties.loadScript`),
 * where to write the results (`properties.resultsFile`),
