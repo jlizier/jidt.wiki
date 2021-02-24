@@ -14,6 +14,7 @@ Several sets of demonstration code are distributed with the toolkit (as well as 
 * [[GPU]] -- describes how to use the GPU implementation of the KSG estimators (readme stored in `cuda` folder).
 * [SchreiberTeDemos](SchreiberTeDemos) -- `demos/octave/SchreiberTransferEntropyExamples` -- using the toolkit to reproduce the transfer entropy examples originally included in Schreiber's 2000 paper introducing transfer entropy;
 * [CellularAutomataDemos](CellularAutomataDemos) -- `demos/octave/CellularAutomata` -- using the Java toolkit to plot local information dynamics profiles in cellular automata; the demo is run under Octave or Matlab;
+* [Flocking/Swarming](Flocking) -- `demos/octave/FlockingAnalysis` -- a set of scripts to compute transfer entropy (and active information storage) for pairwise interactions within a flock or swarm, assuming the individuals are homogeneous
 * [DetectingInteractionLags](DetectingInteractionLags) -- `demos/octave/DetectingInteractionLags` -- demonstration of using the transfer entropy with source-destination lags; the demo is run under Octave or Matlab;
 * [InterregionalTransfer](InterregionalTransfer) -- `demos/java/interregionalTransfer` -- higher level example using collective transfer entropy to infer effective connections between "regions" of data;
 * [NullDistributions](NullDistributions) -- `demos/octave/NullDistributions` -- investigating the correspondence between analytic and resampled distributions for TE and MI under null hypotheses of no relationship; the demo is run under Octave or Matlab;
