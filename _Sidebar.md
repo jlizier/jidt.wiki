@@ -18,6 +18,7 @@
   * [[GPU]]
   * [Cellular Automata](CellularAutomataDemos)
   * [Schreiber Transfer entropy demos](SchreiberTeDemos)
+  * [Flocking/Swarming](Flocking)
   * [Detecting interaction lags](DetectingInteractionLags)
   * [Null distributions](NullDistributions)
   * [Interregional transfer](InterregionalTransfer)
