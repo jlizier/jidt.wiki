@@ -102,7 +102,7 @@ You can run a sample analysis as follows:
     ```matlab
     runAnalysis(properties)
     ```
-    This will finish by printing out an average transfer entropy across all interacting pairs, and storing all of the relevant results (including relative headings and positions, average transfer entropy, and local transfer entropies for each observation of an in-range interaction) in the specified results file.
+    This will finish by printing out an average transfer entropy across all interacting pairs, and storing all of the relevant results (including relative headings and positions, optimised parameters, average transfer entropy, and local transfer entropies for each observation of an in-range interaction) in the specified results file.
 1. Read the results from the results file and plot the local TEs against relative source-target position:
     ```matlab
     plotLocalTEs()
