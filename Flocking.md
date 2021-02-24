@@ -16,6 +16,8 @@ We have used this method, and in particular these scripts, to analyse tracking d
 * M. Kent et al., ["Speed-mediated properties of schooling"](https://doi.org/10.1098/rsos.181482), _Royal Society Open Science_, vol. 6, no. 2, 181482, 2019. doi:10.1098/rsos.181482
 * M.J. Hansen et al., ["The effect of predation risk on group positioning behaviour and information flow during repeated collective decisions"](https://doi.org/10.1016/j.anbehav.2021.01.005), _Animal Behaviour_, in press, 2021; doi:10.1016/j.anbehav.2021.01.005 -- _contains some more technical details than the others in this list_.
 
+I've summarised our method and some of these applications in a [presentation](http://lizier.me/joseph/presentations/20191002-WhatInfoDynamicsTellsUsAboutFlocks-forWeb.pdf) at CCS 2019.
+
 ### Background
 
 Swarm/flocking data has many differences to regular multivariate time series, and it doesn't make a lot of sense to treat them as a standard time series. These issues include:
@@ -23,6 +25,8 @@ Swarm/flocking data has many differences to regular multivariate time series, an
 * You could select shorter parts of the time series when pairs of individuals are in frame, although they are usually only within interaction range for a few frames out of the whole time they are together in view. When they are far apart, it doesn't make sense to examine a potential interaction.
 * You could select shorter time series when pairs are both in frame and within interaction range. But you'll be left with very little data for each pair.
 * The relevant information for an interaction between two individuals in a flock/swarm is not directly in their absolute position/velocity (which is the raw tracking data we usually have). Instead, the relevant information sits in other derived variables -- i.e. relative headings, relative distances, etc. Think of how one individual in the swarm updates it's heading/speed in a 3-zone model -- it uses relative headings and velocities of its near neighbours, not their absolute headings / velocities. 
+
+<img src="https://raw.githubusercontent.com/wiki/jlizier/jidt/images/Flocking/fish-xy.png" width="400" align="right">
 
 In order to address these issues, our approach as detailed in the papers above:
 1. Extracts sample observations of source-target interactions from all observed pairs with a given range in the tracking view at each timestep, extracting the relative headings / velocities and heading updates (as detailed above). This pulls the relevant variables for examining how relative information from the source adds predictive information about the target individual's state update.
@@ -32,9 +36,11 @@ This approach is used to return an average transfer entropy across all sample so
 
 ### Step 1 -- obtain some data
 
-This is just an example to generate some data -- you can use your own data from other sources; see info on how to change how this is loaded in step 2 below.
+We loaders for tracking data in some flat file format, but we also faciliate you writing your own loaders for your own file formats to then provide the data in a compatible format. See details in Step 3 below.
 
-We will generate sample data using the [NetLogo](https://ccl.northwestern.edu/netlogo/) script at `demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo` (see in [repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo)). This NetLogo model, which simulates simple 3-zone flocking behaviour in 2D, has been adapted from the original CC BY NC SA 3.0 licensed `Flocking` model distributed with NetLogo, and is released under the same license.
+For the purposes of a demonstration, we will generate sample data using the [NetLogo](https://ccl.northwestern.edu/netlogo/) model distributed at `demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo` (see in [repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo)). This NetLogo model, which simulates simple 3-zone flocking behaviour in 2D, has been adapted from the original CC BY NC SA 3.0 licensed `Flocking` model distributed with NetLogo, and is released under the same license.
+
+<img src="https://raw.githubusercontent.com/wiki/jlizier/jidt/images/Flocking/NetLogoFlocking.png" width="600" align="right">
 
 The fastest way to generate sample flocking data via this NetLogo model is as follows:
 1. Open this script using NetLogo v6 (some tweaks to the file I/O may be required for NetLogo v5)
@@ -66,6 +72,8 @@ Have a look through the `loadProperties.m` file to see what parameters you can c
 * location of the data file(s) (`properties.files`),
 * which matlab function file to use to read these data files into our standard format or you can add your own file reader (`properties.loadScript`),
 * where to write the results (`properties.resultsFile`),
+* distance within which to consider a pair as interacting (`properties.pairRange`),
+* whether to make the transfer entropy calculation based on heading or speed or both (`properties.headingcalc` and `properties.speedcalc`) and whether to include relative source position (`properties.includeSourcePositionInTransfer`),
 * which transfer entropy estimator to use from Gaussian or KSG (`properties.estimator`), and
 * which transfer entropy parameters to set (e.g. target history dimension k in `properties.k`) or else a range within which to optimise these parameters (e.g. `properties.kRange`), etc.
 
@@ -94,9 +102,20 @@ You can run a sample analysis as follows:
     ```matlab
     runAnalysis(properties)
     ```
-    This will finish by printing out an average transfer entropy across all interacting pairs.
-1. Read the results from the file and plot the local TEs against relative source-target position:
+    This will finish by printing out an average transfer entropy across all interacting pairs, and storing all of the relevant results (including relative headings and positions, average transfer entropy, and local transfer entropies for each observation of an in-range interaction) in the specified results file.
+1. Read the results from the results file and plot the local TEs against relative source-target position:
     ```matlab
     plotLocalTEs()
     ```
 That plotting file makes a visualisation of the average transfer entropy with respect to relative position of the source to a target. That's a different type of visualisation to those in our paper [Crosato et al.](http://doi.org/10.1007/s11721-018-0157-x) above. You should be able to follow how this plot file is reading the local transfer entropies from the results file though if you want to make any other type of visualisation, such as videos of local TE such as we make in [Wang et al](http://dx.doi.org/10.1371/journal.pone.0040084) above.
+
+A sample visualisation of the average transfer entropies found with respect to relative source position to the target is generated from the NetLogo 3-zone flocking model as follows:
+
+<img src="https://raw.githubusercontent.com/wiki/jlizier/jidt/images/Flocking/TEandDensityVersusRelativePositionSample.png" width="900">
+
+We can make several interesting observations from the following:
+* The transfer entropy is observed to be at elevated levels within an interaction radius of 3 units, and drops quickly to the background noise level outside of this. This can be explained in that the outermost interaction radius in the NetLogo model was set to 3, however we included interacting pairs within a radius of 4 in this example analysis. Clearly there is insignificant information flow between pairs examined who are separated by more than the causal radius.
+* There are two "hot zones" for information transfer here, a semi-ring in front and to the side of the target individual around a radius of 1, and another semi-ring in front and to the side of the target individual just under a radius of 3.
+* The hot zone around a radius of 1 appears to be capturing information flows associated with the triggering the "separate" action of the target individual (minimum radius of 1 is set)
+* The hot zone just under a radius of 3 appears to be capturing information flows associated with new neighbours entering the interaction radius of 3 units. In contrast to closer neighbours who have likely been influencing the target already over a number of time steps, these outer neighbours may not have been influencing the target at the previous time step and so their new influence has a novel effect on the target's state update, manifesting as stronger information flows.
+* Note that these hot zones are specifically in front and to the side of the target fish, but not so much behind it. Yet the align-cohere-separate 3-zone flocking rules apply to neighbours wherever they are within radius. As such, the smaller information flows from behind the fish are an emergent effect here, and are not due to any reduced vision behind the fish. This is likely because neighbours entering the separate zone or outer interaction radius, and causing the large information flows described above, are overwhelmingly likely to enter form the front or side of the target: since the target is moving forwards, and all fish have constant velocity in this example, it is difficult to arrange such a zonal entry from behind the target.
