@@ -126,7 +126,8 @@ nullDist <- .jcall(teCalc,"Linfodynamics/utils/EmpiricalMeasurementDistribution;
 		"computeSignificance", 100L)
 cat("Null distribution for unrelated source and destination",
     "(i.e. the bias) has mean", .jcall(nullDist, "D", "getMeanOfDistribution"),
-    "bits and standard deviation", .jcall(nullDist, "D", "getStdOfDistribution"), "\n")
+    "bits and standard deviation", .jcall(nullDist, "D", "getStdOfDistribution"),
+    ", while the above measurement is beaten by a proportion of", nullDist$pValue, "of the null distribution\n")
 ```
 
 ## Example 4 - Transfer entropy on continuous data using Kraskov estimators
@@ -227,7 +228,7 @@ cat("For random source, result should be close to 0 bits in theory: ", result2, 
 cat("Result for random source is inflated towards 0.3 due to finite observation length ",
     .jcall(teCalc,"I","getNumObservations"), "\n",
     "One can verify that the answer is consistent with that from a\n",
-    "random source by checking: teCalc.computeSignificance(1000); ans.pValue\n");
+    "random source by checking: teCalc.computeSignificance(1000); ans.pValue (for R code see example 3)\n");
 ```
 
 ## Example 6 - Dynamic dispatch with Mutual info calculator
