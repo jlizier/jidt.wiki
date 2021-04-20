@@ -25,7 +25,7 @@ See further installation notes at http://www.rforge.net/rJava/
 
 You can then run your Java code fairly simply in R with rJava:
  1. Load the rJava library: `library("rJava")`
- 1. Start the JVM: `.jinit()`
+ 1. Start the JVM: `.jinit()` -- if you are seeing OutOfMemoryError though you likely need to allocate more memory to the JVM by changing this line to e.g. `.jinit(parameters="-Xmx512m")` to allocate 512 MB.
  1. Tell the JVM where our `infodynamics.jar` file is, using e.g. `.jaddClassPath("PATH/infodynamics.jar")`. Note that if you wish to use a relative path to the jar you will need to have set the working directory in your R environment, either by starting R from the desired working directory, or setting it with `setwd()` or via your R GUI.
  1. Create an instance of the calculator you wish to use, e.g. `teCalc<-.jnew("infodynamics/measures/discrete/TransferEntropyCalculatorDiscrete", 2L, 1L)`. Notice first that the separator for package names to be used here is `/` rather than `.` as is normally used in Java. Next, notice that numeric integer arguments must have the `L` suffix to explicitly cast them as integers (otherwise R casts these as doubles and cannot locate the Java method with the matching signature).
  1. Call methods on the object, e.g. `.jcall(teCalc,"V","addObservations",sourceArray, destArray)`. Notice here how the second argument to the `.jcall` method specifies the return type for the method (here `"V"` for void) -- see the full list of these at http://www.rforge.net/rJava/ including how to specify this when the return type is a Java class (see e.g. [example 3](R_Examples#example-3---transfer-entropy-on-continuous-data-using-kernel-estimators) at [R_Examples](R_Examples)).
