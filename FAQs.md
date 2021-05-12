@@ -8,6 +8,7 @@ On this page, we list several **frequently asked questions** about the toolkit (
  * [Can the Kraskov-Stoegbauer-Grassberger estimator add noise to the data?](#can-the-kraskov-stoegbauer-grassberger-estimator-add-noise-to-the-data)
  * [Why are my results from a Kraskov-Stoegbauer-Grassberger estimator stochastic?](#why-are-my-results-from-a-kraskov-stoegbauer-grassberger-estimator-stochastic)
  * [How do I set the Kraskov-Stoegbauer-Grassberger estimator for transfer entropy to use algorithm 2?](#how-do-i-set-the-kraskov-stoegbauer-grassberger-estimator-for-transfer-entropy-to-use-algorithm-2)
+ * [Can I normalise my transfer entropy values somehow?](#can-i-normalise-my-transfer-entropy-values-somehow)
 
 ### What do I do about `java.lang.OutOfMemoryError`?
 
@@ -94,3 +95,16 @@ teCalcKSG2.setProperty("ALG_NUM", "2");
 ```
 
 before the calculator is initialised. One can switch the calculator back to algorithm 1 by setting this property to have value "1".
+
+### Can I normalise my transfer entropy values somehow?
+
+There are some potential normalisations you can make to TE values in order to try to make them comparable between different time series pairs. Your options are:
+1. If you want to know what proportion of the total uncertainty in the target variable was accounted for by the TE, then normalise by the entropy of the target variable;
+1. if you want to know what proportion of the remaining uncertainty -- after accounting for the target variable's own past (i.e. the active information storage) -- was accounted for by the TE, then normalise by the entropy rate of the target variable.
+Which of these options you choose depends on which of these questions you want to answer; the latter is more common because it's a tighter bound on the TE to the target, but both address slightly different questions and carry their own meaning.
+
+If you want to read further on how the TE is a component of the entropy of the next value of the target/receiver, and within that of the entropy rate of that target/receiver (this being a tighter bound as Thomas says), I can suggest sections 3.2.2 and 4.1.4 of my thesis/book (at [Springer](https://doi.org/10.1007/978-3-642-32952-4) and [preprint](http://lizier.me/joseph/publications/2010-Lizier-LocalInfoDynamics-Thesis.pdf)).
+There's also some commentary on these as normalisation techniques at section 4.5.2 of our book on TE ([Springer](http://doi.org/10.1007/978-3-319-43222-9)). There we also describe how making sure we're incorporating bias correction in the estimator is an important ingredient.
+
+There is one very important caveat to mention here: The above only applies for _Shannon entropies_ (i.e. for discrete or discretised variables). _You cannot do this for continuous valued variables_. This is because the entropy and entropy rate are _differential entropies_, which are not strictly non-negative and are not by definition upper limits to the TE (or any other mutual information involving the variable). So if you've estimated TE say via the KSG estimator, you're not going to be able to use the above. Indeed, I'm not sure there's a good answer for what you could do. You might try to compare the pairwise TE against the whole collective TE from all of the parent variables identified to the target, but this will necessarily leave out any intrinsic uncertainty from being included in the denominator, and I think that would introduce quite some variability.
+
