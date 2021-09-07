@@ -31,7 +31,8 @@ For Python 2:
 
 For Python 3, you may need to install a slightly different version of JPype:
  * On ubuntu linux 18.04 you can install `python3-jpype` via the ubuntu package manager. Otherwise (for earlier versions) it has been reported that `pip3 install jpype1` (You might need to `sudo` that) will install a python 3 compatible JPype (thanks to Michael Wibral). `jpype1-py3` is another available package, however it seems that `jpype1` is more efficient.
- * On windows it has been reported that this works inside anaconda: `pip install -i https://pypi.anaconda.org/pypi/simple jpype1` (thanks to Jonathan de Vries); also I have observed the following to work from command line with anaconda 3 on windows 10: `conda install -c conda-forge jpype1`
+ * Installation of jpype1 using the Anaconda Python stack also works very well via `conda install -c conda-forge jpype1`, e.g. I have observed this to work from command line with anaconda 3 on windows 10.
+ * On windows it has been reported that this works inside anaconda: `pip install -i https://pypi.anaconda.org/pypi/simple jpype1` (thanks to Jonathan de Vries).
 
 You can then run your java code fairly simply in python with JPype:
  1. Import the relevant packages from jPype, e.g.: `from jpype import *`
