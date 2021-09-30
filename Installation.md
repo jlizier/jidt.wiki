@@ -26,7 +26,7 @@ There are only dependencies if:
 ## Install
 
 If you have one of the distributions:
- 1. Unzip the distribution to a location of your choice, and/or move the `infodynamics.jar` file to a relevant location. Ensure that `infodynamics.jar` is on the Java classpath when your code attempts to access it (see e.g. [SimpleJavaExamples](SimpleJavaExamples));
+ 1. Unzip the distribution to a location of your choice, and/or move the `infodynamics.jar` file to a relevant location. Ensure that the location does not have a space in the full path name as I've had reports of this not functioning properly (but have not tracked the source of error yet). Ensure that `infodynamics.jar` is on the Java classpath when your code attempts to access it (see e.g. [SimpleJavaExamples](SimpleJavaExamples));
  1. To update to a new version, simply copy the new distribution over the top of the previous one.
 
 Otherwise, if you are running with the source code via git, see [AntScripts](AntScripts) regarding running `ant` to generate `infodynamics.jar`.
