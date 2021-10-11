@@ -2,7 +2,11 @@
 
 This page will host our course on "Information Theory for analysing Complex Systems", providing the student a theoretical introduction to the relevant tools from information theory, and a practical guide to using JIDT for such analysis. Substantial content will be provided here, including video lectures, tutorial activities and sample code.
 
-For the time being, lecture slides are available in the ```course``` folder of the distribution (from v1.4.1).
+Short video lectures are now available via this [YouTube playlist](https://www.youtube.com/playlist?list=PLOfPLLxr5gsVLSlmzcMnsFANb-uWkArby)
+
+[![Video lectures](https://raw.githubusercontent.com/jlizier/jidt/master/web/YouTubePlaylist.png)](https://www.youtube.com/playlist?list=PLOfPLLxr5gsVLSlmzcMnsFANb-uWkArby)
+
+Lecture slides accompanying these are available in the ```course``` folder of the distribution (from v1.4.1), or see links below.
 
 Lectures for each module are organised into 3 sections or blocks, each designed for ~4 weeks of content for a 12-13 week semester. These are available via the following:
 * Module 0 -- **[Overview](../tree/master/course/Module0-Overview/Lec0a-IntroToCourse.pdf)**
