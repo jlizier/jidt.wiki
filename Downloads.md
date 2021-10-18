@@ -12,11 +12,11 @@ See more details on the distributions below at [#Release_History](#Release_Histo
 
 ## Full Distributions
 
-| Filename | Summary | Release date | Up to | Size | SHA1 Checksum |
+| Link | Summary | Release date | Up to | Size | SHA1 Checksum |
 | --- | --- | --- | --- | --- | --- |
-| [infodynamics-dist-1.5.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.5.zip) | Full distribution V1.5 (<font color="red">**LATEST FULL**</font>) | 26 November 2018 | [tag:v1.5](https://github.com/jlizier/jidt/tree/v1.5) | 18.9 MB |   b6ecc66350abbd5391b95da6d241e5ec3e940aa6 |
-| [infodynamics-dist-1.4.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.4.zip) | Full distribution V1.4 | 26 November 2017 | [tag:v1.4](https://github.com/jlizier/jidt/tree/v1.4) | 10.1 MB | 7a14d909c4d1352ba788c9088c9618d730653c95 |
-| [infodynamics-dist-1.3.1.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.3.1.zip) | Full distribution V1.3.1 | 21 October 2016 | [tag:v1.3.1](https://github.com/jlizier/jidt/tree/v1.3.1) | 10.1 MB | f0dec6b5fd4a889a4586b47d7f3972553d0f7a0f |
+| [infodynamics-dist-1.5.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.5.zip) or via [release:v1.5](https://github.com/jlizier/jidt/releases/tag/v1.5) | Full distribution V1.5 (<font color="red">**LATEST FULL**</font>) | 26 November 2018 | [tag:v1.5](https://github.com/jlizier/jidt/tree/v1.5) | 18.9 MB |   b6ecc66350abbd5391b95da6d241e5ec3e940aa6 |
+| [infodynamics-dist-1.4.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.4.zip) or via [release:v1.4](https://github.com/jlizier/jidt/releases/tag/v1.4) | Full distribution V1.4 | 26 November 2017 | [tag:v1.4](https://github.com/jlizier/jidt/tree/v1.4) | 10.1 MB | 7a14d909c4d1352ba788c9088c9618d730653c95 |
+| [infodynamics-dist-1.3.1.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.3.1.zip) or via [release:v1.3.1](https://github.com/jlizier/jidt/releases/tag/v1.3.1) | Full distribution V1.3.1 | 21 October 2016 | [tag:v1.3.1](https://github.com/jlizier/jidt/tree/v1.3.1) | 10.1 MB | f0dec6b5fd4a889a4586b47d7f3972553d0f7a0f |
 | [infodynamics-dist-1.3.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.3.zip) | Full distribution V1.3 | 19 July 2015 | svn r691 | 10.1 MB | 1630794900430a8bca00529ad977d827d19cdf34 |
 | [infodynamics-dist-1.2.1.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.2.1.zip) | Full distribution V1.2.1 | 12 February 2015 | svn r621 | 9.3 MB | 57c5c7b606284aa9cbe8c50935f9b1c1686b517d |
 | [infodynamics-dist-1.2.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.2.zip) | Full distribution V1.2 | 28 January 2015 | svn r601 | 6.4 MB | f348024e40290bd8babb5b7f4b74f675a49f0816 |
@@ -32,7 +32,7 @@ See more details on the distributions below at [#Release_History](#Release_Histo
 
 Jar only distributions were only released up to v1.4
 
-| Filename | Summary | Release date | Up to | Size | SHA1 Checksum |
+| Link | Summary | Release date | Up to | Size | SHA1 Checksum |
 | --- | --- | --- | --- | --- | --- |
 | [infodynamics-jar-1.4.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-jar-1.4.zip) | Jar only distribution V1.4 (**latest jar**)  | 26 November 2017 | [tag:v1.4](https://github.com/jlizier/jidt/tree/v1.4) | 404 KB | 2676c80fb32bc8d839c83e5e0a6e905fed650425 |
 | [infodynamics-jar-1.3.1.zip](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-jar-1.3.1.zip) | Jar only distribution V1.3.1 | 21 October 2016 | [tag:v1.3.1](https://github.com/jlizier/jidt/tree/v1.3.1) | 404 KB | 67d4589d0cb2898190fabff0526c8919b50f2066 |
