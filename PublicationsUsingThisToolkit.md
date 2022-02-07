@@ -7,7 +7,7 @@ The publication introducing JIDT is:
 
 A full and up to date list of papers citing, but not necessarily using, JIDT are available via this [search on Google scholar](https://scholar.google.com.au/scholar?oi=bibs&hl=en&cites=13917402607833859794). The citation count as of Oct 2021 is 271
 
-A manual list of publications by other authors using JIDT to produce results includes the following. (I'm no longer able to keep this up, so this is bit out of date). Please let me know if you have published a paper using JIDT and I'll add it here.
+A manual list of publications by other authors using JIDT to produce results includes the following. (_I'm no longer able to keep this up, so this is bit out of date_). Please let me know if you have published a paper using JIDT and I'll add it here.
 
   * S. Roy, ["Quantifying interactions among car drivers using information theory"](https://doi.org/10.1063/5.0023243), Chao, 30, 113125 2020
   * W. zu Castell & H. Schrenk, ["Computing the adaptive cycle"](https://www.nature.com/articles/s41598-020-74888-y), Scientific Reports, 10, 18175, 2020
@@ -60,6 +60,7 @@ Publications by other authors mentioning this toolkit:
   * [HCTSA](http://benfulcher.github.io/hctsa/) (Highly Comparative Time-Series Analysis) by [Ben Fulcher](http://www.benfulcher.com/)
   * [NAIL](https://sourceforge.net/projects/nailsystemsbiology/) (Network Analysis and Inference Library) by Daniel G. Hurley, Joseph Cursons, Yi Kan Wang, David M. Budden, Cristin G. Print, and Edmund J. Crampin
   * [FaultMap](https://github.com/SimonStreicher/FaultMap) by Simon Streicher
+  * [QtAC](https://github.com/hannahschrenk/QtAC) by Hannah Schrenk, Carlos Garcia, and Nico Schreiber
 
 ## JIDT used as a teaching tool in University courses:
 
