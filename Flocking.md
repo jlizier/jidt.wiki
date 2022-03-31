@@ -107,7 +107,11 @@ You can run a sample analysis as follows:
     ```matlab
     plotLocalTEs()
     ```
-That plotting file makes a visualisation of the average transfer entropy with respect to relative position of the source to a target. That's a different type of visualisation to those in our paper [Crosato et al.](http://doi.org/10.1007/s11721-018-0157-x) above. You should be able to follow how this plot file is reading the local transfer entropies from the results file though if you want to make any other type of visualisation, such as videos of local TE such as we make in [Wang et al](http://dx.doi.org/10.1371/journal.pone.0040084) above.
+    That plotting file makes a visualisation of the average transfer entropy with respect to relative position of the source to a target. That's a different type of visualisation to those in our paper [Crosato et al.](http://doi.org/10.1007/s11721-018-0157-x) above. You should be able to follow how this plot file is reading the local transfer entropies from the results file though if you want to make any other type of visualisation, such as videos of local TE such as we make in [Wang et al](http://dx.doi.org/10.1371/journal.pone.0040084) above.
+1. Another way of post-processing the data is to read the results from the results file and plot the local TEs (averaged for each target) against target position at each time step:
+    ```matlab
+    watchLocalTEs()
+    ```
 
 A sample visualisation of the average transfer entropies found with respect to relative source position to the target is generated from the NetLogo 3-zone flocking model as follows:
 
