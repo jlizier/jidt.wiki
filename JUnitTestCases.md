@@ -14,7 +14,7 @@ To run the JUnit test cases, you will need to have a `junit.jar` file on your cl
   * in your IDE if you're running the junit test cases there; or
   * supplied to `ant` if you're running the junit test cases via our `build.xml` ant file as described at [AntScripts](AntScripts) -- see the [JUnit task](http://ant.apache.org/manual/Tasks/junit.html) in the ant documentation for more information on how the junit.jar could be supplied to ant. The `build.xml` file is currently implementing option 1 from that page - the required jar files are in `ANT_HOME/lib`. (I have the `ant` and `junit` packages installed on ubuntu 12.04, which already puts those jars in the location I am referencing).
 
-I've been using ant 3.8.2; it does not appear to be compatible with later versions.
+I've been using junit 3.8.2; it does not appear to be compatible with later versions.
 
 ## Running via ant
 
