@@ -15,6 +15,7 @@ We have used this method, and in particular these scripts, to analyse tracking d
 * A. Ward et al., ["Cohesion, order and information flow in the collective motion of mixed-species shoals"](https://doi.org/10.1098/rsos.181132), _Royal Society Open Science_, vol. 5, no. 12, 181473, 2018; doi:10.1098/rsos.181132.
 * M. Kent et al., ["Speed-mediated properties of schooling"](https://doi.org/10.1098/rsos.181482), _Royal Society Open Science_, vol. 6, no. 2, 181482, 2019. doi:10.1098/rsos.181482
 * M.J. Hansen et al., ["The effect of predation risk on group positioning behaviour and information flow during repeated collective decisions"](https://doi.org/10.1016/j.anbehav.2021.01.005), _Animal Behaviour_, in press, 2021; doi:10.1016/j.anbehav.2021.01.005 -- _contains some more technical details than the others in this list_.
+* A.L. Burns et al., ["Self-organization and information transfer in Antarctic krill swarms"](https://doi.org/10.1098/rspb.2021.2361), _Proceedings of the Royal Society B_, vol. 289, p. 20212361, 2022.
 
 I've summarised our method and some of these applications in a [presentation](http://lizier.me/joseph/presentations/20191002-WhatInfoDynamicsTellsUsAboutFlocks-forWeb.pdf) at CCS 2019.
 
