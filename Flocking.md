@@ -77,6 +77,7 @@ Have a look through the `loadProperties.m` file to see what parameters you can c
 * whether to make the transfer entropy calculation based on heading or speed or both (`properties.headingcalc` and `properties.speedcalc`) and whether to include relative source position (`properties.includeSourcePositionInTransfer`),
 * which transfer entropy estimator to use from Gaussian or KSG (`properties.estimator`), and
 * which transfer entropy parameters to set (e.g. target history dimension k in `properties.k`) or else a range within which to optimise these parameters (e.g. `properties.kRange`), etc.
+* whether to include serial or dynamic correlation exclusion (aka Theiler window for nearest neighbour methods) in the information theoretic estimation (set `properties.jidt.autoDynamicCorrelationExclusion = true;`). Note that this setting will require the Econometric Toolbox to be installed in Matlab.
 
 Your next step in an analysis is to check that the properties are all ok in the `loadProperties.m` file for this experiment.
 
