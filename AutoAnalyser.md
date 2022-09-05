@@ -4,11 +4,11 @@ _Demo to allow the user to compute transfer entropy via a GUI, and to automatica
 
 ## Auto Analyser Demo
 
-This demonstration (available from release 1.3) gives you the simplest possible way to get started with a transfer entropy calculation in JIDT.
+This demonstration (available from release 1.3) gives you the simplest possible way to get started with an information theoretic calculation in JIDT, for measures such as mutual information, transfer entropy, etc.
 
 The demo provides a GUI for you to:
  1. select a *data set*,
- 1. select a transfer entropy *estimator*, and
+ 1. select an *estimator*, and
  1. make *parameter settings* for that estimator.
 Once you have done that, the demo:
  1. *Computes the transfer entropy* from that data set _without you needing to write any code_, and
