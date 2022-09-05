@@ -1,6 +1,6 @@
 # Java Information Dynamics Toolkit (JIDT)
 
-Copyright (C) 2012- [Joseph T. Lizier](http://lizier.me/joseph/); 2014- Ipek Özdemir; 2017- [Pedro Mediano](https://www.doc.ic.ac.uk/~pam213/); 2019- Emanuele Crosato, Sooraj Sekhar, Oscar Huaigu Xu
+Copyright (C) 2012- [Joseph T. Lizier](http://lizier.me/joseph/); 2014- Ipek Özdemir; 2017- [Pedro Mediano](https://www.doc.ic.ac.uk/~pam213/); 2019- Emanuele Crosato, Sooraj Sekhar, Oscar Huaigu Xu; 2022- [David Shorten](https://scholar.google.com/citations?user=ggF3Lt4AAAAJ&hl=en)
 
 *JIDT* provides a stand-alone, open-source code Java implementation (also usable in [Matlab, Octave](UseInOctaveMatlab), [Python](UseInPython), [R](UseInR), [Julia](UseInJulia) and [Clojure](UseInClojure)) of information-theoretic measures of distributed computation in complex systems: i.e. information storage, transfer and modification.
 
@@ -19,8 +19,8 @@ JIDT is distributed under the [GNU GPL v3 license](http://www.gnu.org/licenses/g
 # Getting started
 
 1. [Download](Downloads) and [Installation](Installation) is very easy!
-    1. _Quick start_: take a `git clone` or download the latest [v1.5 full distribution](http://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.5.zip) (suitable for all platforms) and see the readme.txt file therein.
-1. [Documentation](Documentation) including: the paper describing JIDT at [arXiv:1408.3270](http://arxiv.org/abs/1408.3270) (distributed with the toolkit), a (beta) [Course](Course) including short video lectures and a shorter [Tutorial](Tutorial), and [Javadocs (v1.5 here)](http://lizier.me/joseph/software/jidt/javadocs/v1.5/);
+    1. _Quick start_: take a `git clone` or download the latest [v1.6 full distribution](https://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.6.zip) (suitable for all platforms) and see the readme.txt file therein.
+1. [Documentation](Documentation) including: the paper describing JIDT at [arXiv:1408.3270](http://arxiv.org/abs/1408.3270) (distributed with the toolkit), a (beta) [Course](Course) including short video lectures and a shorter [Tutorial](Tutorial), and [Javadocs (v1.6 here)](http://lizier.me/joseph/software/jidt/javadocs/v1.6/);
 1. [Demos](Demos) are included with the full distribution, including a [GUI app](AutoAnalyser) for automatic analysis and code generation (see picture below), [simple java demos](SimpleJavaExamples) and [cellular automata (CA) demos](CellularAutomataDemos).
     1. These Java tools can easily be used in [Matlab/Octave](OctaveMatlabExamples), [Python](PythonExamples), [R](R_Examples), [Julia](JuliaExamples) and [Clojure](Clojure_Examples)! (click on each language here for examples)
 
@@ -44,6 +44,14 @@ And please [let me know](mailto:joseph.lizier_AT_gmail.com) about any publicatio
 See other [PublicationsUsingThisToolkit](PublicationsUsingThisToolkit).
 
 # News
+
+_5/09/2022_ - New full distribution files available for **release v1.6**; Changes for v1.6 include:
+Adding Flocking/Schooling/Swarming demo;
+Included Pedro's code on IIT and O-/S-Information measures;
+Spiking TE estimator added from David;
+Fixed up AutoAnalyser to work well for Python3 and numpy;
+Links to lecture videos included in the beta wiki for the course;
+Added rudimentary effective network inference (simplified version of the IDTxl full algorithm) in demos/octave/EffectiveNetworkInference;
 
 _26/11/2018_ - New jar and full distribution files available for **release v1.5**; Changes for v1.5 include:
 Added GPU (cuda) capability for KSG Conditional Mutual Information calculator (proper documentation to come), brief [wiki page](../../wiki/GPU) and unit tests included;
