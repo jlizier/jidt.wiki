@@ -4,7 +4,7 @@ _Process to follow on making a new release of JIDT_
 
 This page, intended for developers, outlines the process we follow in making a new release of JIDT:
 
- 1. Check the PDFs for all Demos in the repository are up to date
+ 1. Check the PDFs for all Demos in the repository are up to date (works better from Chrome)
  1. Update build.xml for the new version number
  1. Update readme-template.txt and README.md with release notes etc
  1. Build the releases in a clean checkout.
