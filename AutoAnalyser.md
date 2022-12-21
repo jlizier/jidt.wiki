@@ -21,7 +21,7 @@ This demonstration is found at [demos/AutoAnalyser](../blob/master/demos/AutoAna
 ### Running the Auto Analyser GUI app
 
 Run the `AutoAnalyser` GUI app via either:
- 1. Double-clicking your `infodynamics.jar` file in the top level of the distribution (though note this does not give you a console for full calculation details or errors), OR
+ 1. Double-clicking your `infodynamics.jar` file in the top level of the distribution (note: you may need to set your OS to open jar files with Java if this is not default; and note this does not give you a console for full calculation details or errors), OR
  1. Run the AutoAnalyser launcher shell script from the `demos/AutoAnalyser` folder, via either:
   a. the shell script `launchAutoAnalyser.sh` (may require `chmod u+x`), or
   a. the batch file `launchAutoAnalyser.bat` (for Windows).
