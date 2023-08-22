@@ -8,7 +8,7 @@ Here we describe how to install and start using the toolkit (it's pretty simple!
 
 Download the latest distribution; either (note: these distributions are suitable for all platforms):
  1. git repository -- by taking a `git clone` of this repo. This is the bleeding edge to stay right up to date. See [https://github.com/jlizier/jidt](https://github.com/jlizier/jidt) for repo details, and [AntScripts](AntScripts) for build instructions as you will have to build it yourself from the repo; or
- 1. [v1.6 full distribution](https://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.6.zip) -- this is recommended for users preferring not to use git (includes jar file, javadocs, demonstrations, unit tests and build scripts).
+ 1. [v1.6.1 full distribution](https://lizier.me/joseph/software/jidt/download.php?file=infodynamics-dist-1.6.1.zip) -- this is recommended for users preferring not to use git (includes jar file, javadocs, demonstrations, unit tests and build scripts).
 
 See all distributions and brief descriptions at [Downloads](Downloads).
 
