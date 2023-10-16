@@ -25,7 +25,7 @@ Run the `AutoAnalyser` GUI app via either:
  1. Run the AutoAnalyser launcher shell script from the `demos/AutoAnalyser` folder, via either:
   a. the shell script `launchAutoAnalyser.sh` (may require `chmod u+x`), or
   a. the batch file `launchAutoAnalyser.bat` (for Windows).
- 1. OR to run via Matlab if you do not have a separate JRE installation, then in Matlab open the folder `demos/AutoAnalyser` and run the script `launchAutoAnalyser.m` (download [here](https://github.com/jlizier/jidt/raw/master/demos/AutoAnalyser/launchAutoAnalyser.m) separately if you are running release v1.5 or earlier and save in that folder).
+ 1. OR to run via Matlab/Python if you do not have a separate JRE installation, open the folder `demos/AutoAnalyser` and run the script `launchAutoAnalyser.m`/`launchAutoAnalyser.py` (download separately if you are running release v1.5 or earlier and save in that folder).
 
 This will start the launcher GUI app, which looks like:
 
