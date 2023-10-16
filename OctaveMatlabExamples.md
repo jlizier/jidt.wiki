@@ -9,6 +9,8 @@ These examples have been confirmed to work in both Octave and Matlab.
 
 Please see [UseInOctaveMatlab](UseInOctaveMatlab) for instructions on how to begin using the java toolkit from inside octave or matlab.
 
+**NOTE** -- these examples are limited, old and specific. **You are better to generate your own matlab code** using the [AutoAnalyser](AutoAnalyser).
+
 This page contains the following code examples:
   * [Example 1 - Transfer entropy on binary data](#example-1---transfer-entropy-on-binary-data)
   * [Example 2 - Transfer entropy on multidimensional binary data](#example-2---transfer-entropy-on-multidimensional-binary-data)
