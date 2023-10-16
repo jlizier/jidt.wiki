@@ -8,6 +8,8 @@ This page describes a basic set of demonstration scripts for using the toolkit i
 
 Please see [UseInPython](UseInPython) for instructions on how to begin using the java toolkit from inside python.
 
+**NOTE** -- these examples are limited, old and specific. **You are better to generate your own python code** using the [AutoAnalyser](AutoAnalyser).
+
 Note that these examples use [JPype](http://jpype.sourceforge.net/) -- you will need to alter them if you want to use another Python-Java interface.
 
 This page contains the following code examples:
