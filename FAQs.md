@@ -9,6 +9,7 @@ On this page, we list several **frequently asked questions** about the toolkit (
  * [Why are my results from a Kraskov-Stoegbauer-Grassberger estimator stochastic?](#why-are-my-results-from-a-kraskov-stoegbauer-grassberger-estimator-stochastic)
  * [How do I set the Kraskov-Stoegbauer-Grassberger estimator for transfer entropy to use algorithm 2?](#how-do-i-set-the-kraskov-stoegbauer-grassberger-estimator-for-transfer-entropy-to-use-algorithm-2)
  * [Can I normalise my transfer entropy values somehow?](#can-i-normalise-my-transfer-entropy-values-somehow)
+ * [I want to make a conditional entropy calculation?](#i-want-to-make-a-conditional-entropy-calculation)
 
 ### What do I do about `java.lang.OutOfMemoryError`?
 
@@ -108,3 +109,12 @@ There's also some commentary on these as normalisation techniques at section 4.5
 
 There is one very important caveat to mention here: The above only applies for _Shannon entropies_ (i.e. for discrete or discretised variables). _You cannot do this for continuous valued variables_. This is because the entropy and entropy rate are _differential entropies_, which are not strictly non-negative and are not by definition upper limits to the TE (or any other mutual information involving the variable). So if you've estimated TE say via the KSG estimator, you're not going to be able to use the above. Indeed, I'm not sure there's a good answer for what you could do. You might try to compare the pairwise TE against the whole collective TE from all of the parent variables identified to the target, but this will necessarily leave out any intrinsic uncertainty from being included in the denominator, and I think that would introduce quite some variability.
 
+### I want to make a conditional entropy calculation?
+
+As of Feb 2024, there are no implementations for conditional entropy in JIDT -- mainly because I never really had reason for it, and there has been little demand. Most of my empirical work is on MI / CMI based measures rather than entropies.
+
+If you just want to use discrete data, you can use two Entropy estimators and take the difference between them (H(X|Y) = H(X,Y) - H(Y)); you'll just need to combine the X,Y into a re-encoded joint variable (doable with the MatrixUtils.computeCombinedValues() method).
+
+Ditto for continuous valued data, though here to make a joint variable you just put them as separate columns in a 2D array and pass these to the corresponding MultiVariate class for each continuous entropy estimator. You can do that for Gaussian, Kernel and Kozachenko variants. Combining 2x Kozachenko estimators is the closest you'll get to a KSG style implementation, though the biases won't cancel out as nicely (this can kind of be done with some extra maths if you look into how KSG works internally, but may or may not be worth doing that).
+
+The call sequences are basically the same as you will see for the Entropy estimators in the AutoAnalyser, though as of Feb 2024 the AutoAnalyser only shows this for univariates. The only difference for Multivariates should be the initialisation to give the number of dimensions and then passing in 2D arrays for setObservations.
