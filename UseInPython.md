@@ -15,11 +15,11 @@ You can rapidly generate examples of using the toolkit in Python using the [Auto
 
 ## Virtual environment creation
 
-You can skip thinking too hard about setting up packages if you want to use a [Python virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), and use our environment creation (`create_env.sh`) and start (`start_env.sh`) scripts in the folder `demos/python`.
+You can skip thinking too hard about setting up packages if you want to use a [Python virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/), and use our environment creation (`create_env.sh` or `create_env.bat`) and start (`start_env.sh`) scripts in the folder `demos/python`.
 
-**Step 1** -- run `source create_env.sh` to create the virtual environment in a sub-folder `jpype_env`, and then install `jpype1` and `numpy` in this environment (required), as well as `scipy`, `matplotlib` and `jupyter` (optional).
+**Step 1** -- run `source create_env.sh` (or `create_env.bat` on Windows) to create the virtual environment in a sub-folder `jpype_env`, and then install `jpype1` and `numpy` in this environment (required), as well as `scipy`, `matplotlib` and `jupyter` (optional).
 
-**Step 2** -- run `source start_env.sh` to start the virtual environment, and run `deactivate` to close it.
+**Step 2** -- run `source start_env.sh` to start the virtual environment, and run `deactivate` to close it. (On Windows, see the final messages resulting from `create_env.bat` on how to start the virtual environment)
 
 ## Using Java objects in Python
 
