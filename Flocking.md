@@ -37,9 +37,9 @@ This approach is used to return an average transfer entropy across all sample so
 
 ### Step 1 -- obtain some data
 
-We loaders for tracking data in some flat file format, but we also faciliate you writing your own loaders for your own file formats to then provide the data in a compatible format. See details in Step 3 below.
+We provide loaders for tracking data in some flat file formats, but we also faciliate you writing your own loaders for your own file formats to then provide the data in a compatible format. See details in Step 3 below.
 
-For the purposes of a demonstration, we will generate sample data using the [NetLogo](https://ccl.northwestern.edu/netlogo/) model distributed at `demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo` (see in [repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo)). This NetLogo model, which simulates simple 3-zone flocking behaviour in 2D, has been adapted from the original CC BY NC SA 3.0 licensed `Flocking` model distributed with NetLogo, and is released under the same license.
+For the purposes of a demonstration, we will generate sample data using the [NetLogo](https://ccl.northwestern.edu/netlogo/) model distributed in the partner [jidt-cc-extras](https://github.com/jlizier/jidt-cc-extras) repo at `demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo` (download from the [file in jidt-cc-extras repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo)). This NetLogo model, which simulates simple 3-zone flocking behaviour in 2D, has been adapted from the original CC BY NC SA 3.0 licensed `Flocking` model distributed with NetLogo, and is released under the same license.
 
 <img src="https://raw.githubusercontent.com/wiki/jlizier/jidt/images/Flocking/NetLogoFlocking.png" width="600" align="right">
 
