@@ -37,7 +37,7 @@ This approach is used to return an average transfer entropy across all sample so
 
 ### Step 1 -- obtain some data
 
-We provide loaders for tracking data in some flat file formats, but we also faciliate you writing your own loaders for your own file formats to then provide the data in a compatible format. See details in Step 3 below.
+We provide loaders for tracking data in some flat file formats, but we also faciliate you writing your own loaders for your own file formats to then provide the data in a compatible format. See details in "Step 3 -- set up your properties file" below.
 
 For the purposes of a demonstration, we will generate sample data using the [NetLogo](https://ccl.northwestern.edu/netlogo/) model distributed in the partner [jidt-cc-extras](https://github.com/jlizier/jidt-cc-extras) repo at `demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo` (download from the [file in jidt-cc-extras repo](https://github.com/jlizier/jidt/blob/master/demos/octave/FlockingAnalysis/NetLogoExample/Flocking.nlogo)). This NetLogo model, which simulates simple 3-zone flocking behaviour in 2D, has been adapted from the original CC BY NC SA 3.0 licensed `Flocking` model distributed with NetLogo, and is released under the same license.
 
@@ -71,7 +71,7 @@ Your `loadProperties.m` file contains all of the parameter settings your analysi
 
 Have a look through the `loadProperties.m` file to see what parameters you can change -- all of those are documented in that sample properties file in some way. They include:
 * location of the data file(s) (`properties.files`),
-* which matlab function file to use to read these data files into our standard format or you can add your own file reader (`properties.loadScript`),
+* which matlab function file to use to read these data files into our standard format or you can add your own file reader (`properties.loadScript`). The comments for this sample properties file also describe how to handle individuals not being present at each time step in the data;
 * where to write the results (`properties.resultsFile`),
 * distance within which to consider a pair as interacting (`properties.pairRange`),
 * whether to make the transfer entropy calculation based on heading or speed or both (`properties.headingcalc` and `properties.speedcalc`) and whether to include relative source position (`properties.includeSourcePositionInTransfer`),
