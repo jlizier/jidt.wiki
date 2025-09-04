@@ -17,7 +17,7 @@ See all distributions and brief descriptions at [Downloads](Downloads).
 None! You don't need any other downloads to start using this code _in general_.
 
 There are only dependencies if:
- 1. You don't have java installed - [download the Java SE / JDK](http://www.oracle.com/technetwork/java/javase/overview/index.html). It's better to install the JDK (development kit) instead of [JRE](http://java.com/) (runtime environment), since this will allow you to make Java code changes instead of only running the java code. Also make sure to install 64-bit Java if you are on a 64-bit machine;
+ 1. You don't have java installed - [download the Java SE / JDK](http://www.oracle.com/technetwork/java/javase/overview/index.html). It's better to install the JDK (development kit) instead of [JRE](http://java.com/) (runtime environment), since this will allow you to make Java code changes instead of only running the java code. Also make sure to install 64-bit Java if you are on a 64-bit machine, and that you set the `JAVA_HOME` environment variable ([Google set JAVA_HOME](https://www.google.com/search?q=set+JAVA_HOME) if you're unsure how to do that);
  1. You wish to (re-)build the project (if you're changing the source files or using a git checkout instead of downloading the zip) using the `build.xml` script - this requires [ant](http://ant.apache.org/). See [AntScripts](AntScripts) for build instructions;
  1. You wish to run the JUnit test cases - this requires [JUnit](http://www.junit.org/) - for how to run JUnit with our ant script see [JUnitTestCases](JUnitTestCases) and [AntScripts](AntScripts);
  1. You wish to use the GPU estimators - this requires a CUDA-enabled GPU card, and CUDA toolkit installed; see the [GPU](GPU) page for details.
